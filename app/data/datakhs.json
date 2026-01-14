@@ -1,0 +1,22 @@
+{
+  "khs": {
+    "1": {
+      "semester": 1,
+      "matkul": "Algoritma",
+      "nilai": "A",
+      "ip": 4.0
+    },
+    "2": {
+      "semester": 2,
+      "matkul": "Basis Data",
+      "nilai": "B+",
+      "ip": 3.5
+    },
+    "3": {
+      "semester": 3,
+      "matkul": "Pemrograman Mobile",
+      "nilai": "A",
+      "ip": 3.8
+    }
+  }
+}
